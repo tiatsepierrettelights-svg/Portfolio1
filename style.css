@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(91, 116, 123);
+}
+.header{
+    justify-content: left;
+    margin-left: 20px;
+    margin-top: 25px;
+    text-align: justify;
+    display: contents;
+    flex-direction: column;
+    color: aliceblue;
+}
+.photo{
+    padding-bottom: 40px;
+    border: 100px;
+}
+.nom{
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, serif;
+    text-decoration: double;
+}
+p   .boiteorange {
+    border: 1px dotted black;
+    padding-top: 1em;
+    padding-right: 2em;
+    padding-bottom: 3em;
+    padding-left: 4em;
+    background-color: #fc9;
+    width: 10em;
+    text-align: justify;
+}
